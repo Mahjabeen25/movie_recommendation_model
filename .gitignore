@@ -1,0 +1,6 @@
+similarity.pkl
+movies.pkl
+*.csv
+__pycache__/
+*.pyc
+.env
